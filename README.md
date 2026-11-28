@@ -1,5 +1,7 @@
 # Eventual orders of modular Hadamard matrices at composite moduli
 
+This work is preserved in the [supporting research archive](https://github.com/4ndrxxs/formal-combinatorics/blob/main/archive/README.md#further-modular-hadamard-results). The related active repository addresses [Kuperberg’s Conjecture 5.1](https://github.com/4ndrxxs/kuperberg-modular-hadamard).
+
 For a positive odd composite modulus m, which sufficiently large individual orders n admit a sign matrix H with HHᵀ congruent to nI modulo m?
 
 ## Partial result
